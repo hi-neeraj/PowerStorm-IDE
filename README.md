@@ -2,7 +2,7 @@
 
 # PowerStorm IDE
 
-**A high-performance, zero-configuration C/C++ IDE for microcontroller and embedded systems development**
+**A high-performance, C/C++ IDE for microcontroller and embedded systems development**
 
 [![Status](https://img.shields.io/badge/Status-Beta-orange.svg)](https://powerstormide.com)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg)](https://powerstormide.com)
