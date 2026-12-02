@@ -13,7 +13,7 @@ a) Website & Downloads:
 We do not require you to create an account, sign up, or provide your name, email address, or any personal information to download or use PowerStorm IDE.
 
 b) The Software on your device
-PowerStorm IDE runs locally on your device. We do not collect, upload, read, or store your source code, firmware projects, terminal commands, or local folders. The Software does not connect to our servers, and it sends no usage data, telemetry, or crash reports to us. The beta expiry is checked using only the date on your own device. The compilers and tools bundled with the Software run on your device as separate programs, and we receive no data from them.
+PowerStorm IDE runs locally on your device. We do not collect, upload, read, or store your source code, firmware projects, terminal commands, or local folders. The Software does not connect to our servers, and it sends no usage data, telemetry, or crash reports to us. The beta expiry is checked using only the date on your own device. The compilers and tools the Software uses run on your device as separate programs, and we receive no data from them.
 
 c) Website Cookies & Analytics
 Our website does not use cookies, analytics tools, or advertising trackers of its own.
