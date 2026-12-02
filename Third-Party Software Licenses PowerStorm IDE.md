@@ -1,14 +1,13 @@
 # Third-Party Software Licenses: PowerStorm IDE
 
-**PowerStorm IDE** 1.0.0 (Beta) **Last Updated:** November 29, 2026
-
-*Note: Text in \[square brackets\] must be replaced with your real details before publishing. The "Developer ke liye notes" section at the end is for you only: delete it.*
+**PowerStorm IDE** 1.0.0 (Beta) 
+**Last Updated:** November 29, 2026
 
 ## About This File
 
 PowerStorm IDE would not be possible without the work of many open-source developers and communities. We thank everyone who builds and maintains the tools listed below.
 
-PowerStorm IDE starts most of these tools as **separate programs** (command-line processes). It does not link their code into the PowerStorm IDE program itself, and **\[it does not modify them: confirm this is true for every tool\]**. Each tool stays under its own license, which is listed below and included in full in the **LICENSES** folder in the installation folder. These licenses apply only to the respective tool, not to the PowerStorm IDE program, which is covered by the PowerStorm IDE EULA. Nothing in the EULA limits the rights these licenses give you.
+PowerStorm IDE starts most of these tools as **separate programs** (command-line processes). It does not link their code into the PowerStorm IDE program itself, and **it does not modify them**. Each tool stays under its own license, which is listed below and included in full in the **LICENSES** folder in the installation folder. These licenses apply only to the respective tool, not to the PowerStorm IDE program, which is covered by the PowerStorm IDE EULA. Nothing in the EULA limits the rights these licenses give you.
 
 All product names and trademarks belong to their respective owners. Their use here is only to identify the tools and does not mean the owners endorse PowerStorm IDE.
 
@@ -27,7 +26,6 @@ All product names and trademarks belong to their respective owners. Their use he
 - **Includes (main parts):** GCC, GNU Binutils, GDB, and the Newlib C library
 - **Licenses:** GCC, Binutils, and GDB are under the GNU General Public License version 3 (GPLv3). The GCC runtime libraries (such as libgcc and libstdc++) are GPLv3 with the GCC Runtime Library Exception 3.1. Newlib is under several permissive, BSD-style licenses. See the license files inside the toolchain for the exact terms of each part.
 - **Copyright:** © Free Software Foundation, Inc. and other contributors; toolchain packaged by Arm Limited
-- **Version shipped:** \[e.g. 13.3.Rel1\]
 - **Website:** https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads
 
 ### 1.3 SDCC (Small Device C Compiler)
