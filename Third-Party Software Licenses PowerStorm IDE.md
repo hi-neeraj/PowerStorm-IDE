@@ -57,9 +57,41 @@ PowerStorm IDE downloads these tools from their official sites (such as GitHub o
 - **License:** GPLv2 with Classpath Exception
 - **Website:** https://openjfx.io
 
-### 8. Other libraries and fonts
+### 8. ControlsFX
+- **License:** BSD 3-Clause License
+- **Website:** https://github.com/controlsfx/controlsfx
 
-They are listed in the file **THIRD-PARTY.txt** in the **LICENSES** folder. The full license texts are also in the **LICENSES** folder.
+### 9. Ikonli (ikonli-javafx)
+- **License:** Apache License 2.0
+- **Website:** https://github.com/kordamp/ikonli
+
+### 10. SQLite JDBC (sqlite-jdbc)
+- **License:** Apache License 2.0
+- **Website:** https://github.com/xerial/sqlite-jdbc
+
+### 11. RichTextFX
+- **License:** BSD 2-Clause License
+- **Website:** https://github.com/FXMisc/RichTextFX
+
+### 12. Eclipse LSP4J
+- **License:** Eclipse Public License 2.0 (EPL-2.0) / Eclipse Distribution License 1.0 (BSD 3-Clause)
+- **Website:** https://github.com/eclipse-lsp4j/lsp4j
+
+### 13. SnakeYAML
+- **License:** Apache License 2.0
+- **Website:** https://bitbucket.org/snakeyaml/snakeyaml
+
+### 14. Google Gson
+- **License:** Apache License 2.0
+- **Website:** https://github.com/google/gson
+
+### 15. JSON-java (org.json)
+- **License:** The JSON License (MIT-style)
+- **Website:** https://github.com/stleary/JSON-java
+
+### 16. juniversalchardet
+- **License:** Mozilla Public License 1.1 (MPL 1.1) / GPLv2+ / LGPLv2.1+
+- **Website:** https://github.com/albfernandez/juniversalchardet
 
 ---
 
