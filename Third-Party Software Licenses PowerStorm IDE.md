@@ -6,7 +6,7 @@
 
 PowerStorm IDE would not be possible without the work of many open-source developers and communities. We thank everyone who builds and maintains the tools listed below.
 
-PowerStorm IDE starts most of these tools as **separate programs** (command-line processes). It does not link their code into the PowerStorm IDE program itself, and it does not modify them. Each tool stays under its own license, which is listed below and included in full in the **LICENSES** folder in the installation folder. These licenses apply only to the respective tool, not to the PowerStorm IDE program, which is covered by the PowerStorm IDE EULA. Nothing in the EULA limits the rights these licenses give you.
+PowerStorm IDE downloads the compilers and tools below automatically from their official hosting sites (such as GitHub or SourceForge) and starts them as **separate programs** (command-line processes). It does not link their code into the PowerStorm IDE program itself, and it does not modify them. Each tool stays under its own license, which is listed below. These tools are not included in the PowerStorm IDE installer, and each downloaded package comes with its own license and readme files. The license texts of the components that are included in the installer (such as the Java runtime, libraries, and fonts) are in the **LICENSES** folder in the installation folder. These licenses apply only to the respective tool, not to the PowerStorm IDE program, which is covered by the PowerStorm IDE EULA. Nothing in the EULA limits the rights these licenses give you.
 
 All product names and trademarks belong to their respective owners. Their use here is only to identify the tools and does not mean the owners endorse PowerStorm IDE.
 
@@ -43,16 +43,16 @@ All product names and trademarks belong to their respective owners. Their use he
 
 ## 2. Java Runtime and UI Framework
 
-PowerStorm IDE runs on the Java platform.
+PowerStorm IDE runs on the Java platform, and the Java runtime is included in the installer.
 
 - **OpenJDK** (Java runtime): GNU General Public License version 2 with the Classpath Exception. © Oracle and/or its affiliates and other OpenJDK contributors. https://openjdk.org
 - **OpenJFX / JavaFX** (user interface): GNU General Public License version 2 with the Classpath Exception. © Oracle and/or its affiliates and other OpenJFX contributors. https://openjfx.io
 
 The Classpath Exception allows these to be used with applications under other licenses, such as PowerStorm IDE.
 
-## 3. Other Open-Source Libraries, Icons, and Fonts
+## 3. Other Open-Source Libraries and Fonts
 
-PowerStorm IDE may also include other open-source libraries, icons, and fonts, for example under the MIT License, the Apache License 2.0, the SIL Open Font License 1.1, or Creative Commons Attribution licenses. They stay under their own licenses and are credited to their authors. Their license texts and copyright notices are included in the **LICENSES** folder in the installation folder.
+PowerStorm IDE also includes other open-source libraries and fonts, for example under the MIT License, the Apache License 2.0, or the SIL Open Font License 1.1. They stay under their own licenses and are credited to their authors. Their license texts and copyright notices are included in the **LICENSES** folder in the installation folder.
 
 ## 4. Source Code of Open-Source Components
 
@@ -65,11 +65,11 @@ Some of the tools above are under licenses (such as the GNU GPL) that give you t
 - **OpenJFX / JavaFX:** https://github.com/openjdk/jfx
 - **LLVM / Clangd:** https://github.com/llvm/llvm-project
 
-You can also write to **support@powerstormide.com**, naming the tool and the version in your installation folder, and we will send you the source code or a link to it, free of charge. This offer is valid for at least three years from the date you received PowerStorm IDE.
+You can also write to **support@powerstormide.com**, naming the tool and the version you use, and we will send you the source code or a link to it, free of charge. This offer is valid for at least three years from the date you received PowerStorm IDE.
 
 ## 5. Full License Texts
 
-The complete text of each license is in the **LICENSES** folder in the installation folder:
+For the components included in the installer (such as the Java runtime, libraries, and fonts), the complete text of each license is in the **LICENSES** folder in the installation folder:
 
 - GNU General Public License, version 2 (GPL-2.0)
 - GNU General Public License, version 3 (GPL-3.0)
