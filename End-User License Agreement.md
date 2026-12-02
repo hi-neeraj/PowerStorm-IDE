@@ -22,7 +22,7 @@ Except where this EULA or the law allows, you may not:
 -Remove or change copyright or ownership notices
 -Use the Software to break the law or to harm others
 
-These restrictions apply to the PowerStorm IDE itself. They do not apply to third-party open-source components bundled with the Software, which are covered by their own licenses. Nothing in this EULA limits any rights those licenses give you. These components, their licenses, and where to get the source code of the components that require it are listed in the THIRD-PARTY-LICENSES file in the installation folder.
+These restrictions apply to the PowerStorm IDE itself. They do not apply to third-party open-source componentsthird-party open-source components included with or downloaded by the Software, which are covered by their own licenses. Nothing in this EULA limits any rights those licenses give you. These components, their licenses, and where to get the source code of the components that require it are listed in the THIRD-PARTY-LICENSES file in the installation folder.
 
 
 # 4. Ownership
