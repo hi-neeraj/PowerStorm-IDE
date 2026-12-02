@@ -19,10 +19,13 @@ c) Website Cookies & Analytics
 Our website does not use cookies, analytics tools, or advertising trackers of its own.
 
 
-# 3. Third-Party Platforms
+# 3. Third-Party Platforms and Services
+
 Our website and downloads are delivered through third-party services, such as website hosting and delivery providers and, if you use them, an app store (such as the Microsoft Store), package manager, or software distribution platform. These providers may automatically collect technical data, for example your IP address, browser type, the pages or files you request, or installation, download, and diagnostic data, under their own privacy policies.
 
-This data is collected by those providers, not by us or by the Software. We do not control, access, or receive it, apart from summary statistics that do not identify you (such as the number of downloads). How those providers collect, use, and protect it is their responsibility, and we encourage you to read their privacy policies.
+PowerStorm IDE also downloads the compilers and tools it uses (such as the Arm GNU Toolchain, SDCC, and Clangd) automatically from their official hosting sites, such as GitHub or SourceForge. Your device connects directly to those sites, which may log your IP address and other technical data under their own privacy policies.
+
+This data is collected by those providers and sites, not by us or by the Software. We do not control, access, or receive it, apart from summary statistics that do not identify you (such as the number of downloads). How they collect, use, and protect it is their responsibility, and we encourage you to read their privacy policies.
 
 
 # 4. If You Contact Us
