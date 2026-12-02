@@ -20,7 +20,7 @@ All product names and trademarks belong to their respective owners. Their use he
 - **Copyright:** © LLVM Project Contributors
 - **Website:** https://clangd.llvm.org and https://llvm.org
 
-### 1.2 Arm GNU Toolchain (arm-none-eabi-gcc)
+### 1.2 Arm GNU Toolchain
 
 - **Used for:** compiling, assembling, linking, and debugging code for ARM microcontrollers (such as STM32)
 - **Includes (main parts):** GCC, GNU Binutils, GDB, and the Newlib C library
@@ -33,7 +33,6 @@ All product names and trademarks belong to their respective owners. Their use he
 - **Used for:** compiling C code for 8-bit microcontrollers (such as 8051, STM8, and Z80 families)
 - **Licenses:** The compiler is under the GNU GPL version 2 or later. Some parts (the preprocessor, assembler, and linker) are under GPLv3. The SDCC run-time libraries are under GPLv2 with a linking exception. Small utilities use the zlib/libpng license, and the Boost libraries used by the compiler are under the Boost Software License 1.0. Code produced by SDCC is not itself covered by these licenses.
 - **Copyright:** © SDCC developers and contributors
-- **Version shipped:** \[e.g. 4.4.0\]
 - **PIC device libraries (non-free):** \[Not included / include only if you ship them and their license allows it\]
 - **Website:** https://sdcc.sourceforge.net
 
@@ -42,21 +41,11 @@ All product names and trademarks belong to their respective owners. Their use he
 - **Used for:** compiling code for AVR microcontrollers (such as ATmega)
 - **Licenses:** GCC and GNU Binutils are under GPLv3, with the GCC Runtime Library Exception 3.1 for the GCC runtime libraries. AVR-LibC is under a modified BSD license.
 - **Copyright:** © Free Software Foundation, Inc. and other contributors; AVR-LibC © its authors
-- **Build provided by:** \[name of the package/build you ship, e.g. Microchip AVR toolchain or a community build\]
-- **Version shipped:** \[version\]
+- **Build provided by:** e.g. Microchip AVR toolchain or a community build
 - **Website:** https://gcc.gnu.org and https://www.nongnu.org/avr-libc/
 
-### 1.5 RISC-V GNU Toolchain
 
-- **Used for:** compiling, assembling, linking, and debugging code for RISC-V microcontrollers
-- **Includes (main parts):** GCC, GNU Binutils, GDB, and the Newlib C library
-- **Licenses:** GCC, Binutils, and GDB are under GPLv3. The GCC runtime libraries are GPLv3 with the GCC Runtime Library Exception 3.1. Newlib is under several permissive, BSD-style licenses.
-- **Copyright:** © Free Software Foundation, Inc. and other contributors
-- **Build provided by:** \[name of the package/build you ship\]
-- **Version shipped:** \[version\]
-- **Website:** https://github.com/riscv-collab/riscv-gnu-toolchain
-
-### 1.6 Other Tools
+### 1.5 Other Tools
 
 *Copy this block once for each additional tool you ship (for example OpenOCD, GNU Make, avrdude, or a flashing tool). Delete this block if there are none.*
 
@@ -70,8 +59,8 @@ All product names and trademarks belong to their respective owners. Their use he
 
 PowerStorm IDE runs on the Java platform.
 
-- **OpenJDK** (Java runtime) \[build provider and version, e.g. Eclipse Temurin 21\]: GNU General Public License version 2 with the Classpath Exception. © Oracle and/or its affiliates and other OpenJDK contributors. https://openjdk.org
-- **OpenJFX / JavaFX** (user interface) \[version\]: GNU General Public License version 2 with the Classpath Exception. © Oracle and/or its affiliates and other OpenJFX contributors. https://openjfx.io
+- **OpenJDK** (Java runtime) : GNU General Public License version 2 with the Classpath Exception. © Oracle and/or its affiliates and other OpenJDK contributors. https://openjdk.org
+- **OpenJFX / JavaFX** (user interface): GNU General Public License version 2 with the Classpath Exception. © Oracle and/or its affiliates and other OpenJFX contributors. https://openjfx.io
 
 The Classpath Exception allows these to be used with applications under other licenses, such as PowerStorm IDE.
 
