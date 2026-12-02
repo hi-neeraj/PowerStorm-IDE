@@ -1,13 +1,12 @@
 # Third-Party Software Licenses: PowerStorm IDE
 
-**PowerStorm IDE** 1.0.0 (Beta) 
-**Last Updated:** November 29, 2026
+**PowerStorm IDE** 1.0.0 (Beta) **Last Updated:** December 2, 2026
 
 ## About This File
 
 PowerStorm IDE would not be possible without the work of many open-source developers and communities. We thank everyone who builds and maintains the tools listed below.
 
-PowerStorm IDE starts most of these tools as **separate programs** (command-line processes). It does not link their code into the PowerStorm IDE program itself, and **it does not modify them**. Each tool stays under its own license, which is listed below and included in full in the **LICENSES** folder in the installation folder. These licenses apply only to the respective tool, not to the PowerStorm IDE program, which is covered by the PowerStorm IDE EULA. Nothing in the EULA limits the rights these licenses give you.
+PowerStorm IDE starts most of these tools as **separate programs** (command-line processes). It does not link their code into the PowerStorm IDE program itself, and it does not modify them. Each tool stays under its own license, which is listed below and included in full in the **LICENSES** folder in the installation folder. These licenses apply only to the respective tool, not to the PowerStorm IDE program, which is covered by the PowerStorm IDE EULA. Nothing in the EULA limits the rights these licenses give you.
 
 All product names and trademarks belong to their respective owners. Their use here is only to identify the tools and does not mean the owners endorse PowerStorm IDE.
 
@@ -33,7 +32,6 @@ All product names and trademarks belong to their respective owners. Their use he
 - **Used for:** compiling C code for 8-bit microcontrollers (such as 8051, STM8, and Z80 families)
 - **Licenses:** The compiler is under the GNU GPL version 2 or later. Some parts (the preprocessor, assembler, and linker) are under GPLv3. The SDCC run-time libraries are under GPLv2 with a linking exception. Small utilities use the zlib/libpng license, and the Boost libraries used by the compiler are under the Boost Software License 1.0. Code produced by SDCC is not itself covered by these licenses.
 - **Copyright:** © SDCC developers and contributors
-- **PIC device libraries (non-free):** \[Not included / include only if you ship them and their license allows it\]
 - **Website:** https://sdcc.sourceforge.net
 
 ### 1.4 AVR-GCC and AVR-LibC
@@ -41,54 +39,35 @@ All product names and trademarks belong to their respective owners. Their use he
 - **Used for:** compiling code for AVR microcontrollers (such as ATmega)
 - **Licenses:** GCC and GNU Binutils are under GPLv3, with the GCC Runtime Library Exception 3.1 for the GCC runtime libraries. AVR-LibC is under a modified BSD license.
 - **Copyright:** © Free Software Foundation, Inc. and other contributors; AVR-LibC © its authors
-- **Build provided by:** e.g. Microchip AVR toolchain or a community build
 - **Website:** https://gcc.gnu.org and https://www.nongnu.org/avr-libc/
-
-
-### 1.5 Other Tools
-
-*Copy this block once for each additional tool you ship (for example OpenOCD, GNU Make, avrdude, or a flashing tool). Delete this block if there are none.*
-
-- **Tool:** \[name and version\]
-- **Used for:** \[what it does in PowerStorm IDE\]
-- **License:** \[exact license name and version\]
-- **Copyright:** © \[copyright holder\]
-- **Website:** \[official URL\]
 
 ## 2. Java Runtime and UI Framework
 
 PowerStorm IDE runs on the Java platform.
 
-- **OpenJDK** (Java runtime) : GNU General Public License version 2 with the Classpath Exception. © Oracle and/or its affiliates and other OpenJDK contributors. https://openjdk.org
+- **OpenJDK** (Java runtime): GNU General Public License version 2 with the Classpath Exception. © Oracle and/or its affiliates and other OpenJDK contributors. https://openjdk.org
 - **OpenJFX / JavaFX** (user interface): GNU General Public License version 2 with the Classpath Exception. © Oracle and/or its affiliates and other OpenJFX contributors. https://openjfx.io
 
 The Classpath Exception allows these to be used with applications under other licenses, such as PowerStorm IDE.
 
-## 3. Libraries Inside PowerStorm IDE
+## 3. Other Open-Source Libraries, Icons, and Fonts
 
-*Fill this from your build's dependency list (for example `mvn dependency:list` or `gradle dependencies`). One line per library. Delete the example lines.*
+PowerStorm IDE may also include other open-source libraries, icons, and fonts, for example under the MIT License, the Apache License 2.0, the SIL Open Font License 1.1, or Creative Commons Attribution licenses. They stay under their own licenses and are credited to their authors. Their license texts and copyright notices are included in the **LICENSES** folder in the installation folder.
 
-| Library | Version | License | Copyright |
-| --- | --- | --- | --- |
-| \[example: Gson\] | \[2.10.1\] | \[Apache License 2.0\] | \[© Google Inc.\] |
-| \[library\] | \[version\] | \[license\] | \[copyright holder\] |
+## 4. Source Code of Open-Source Components
 
-## 4. Icons and Fonts
+Some of the tools above are under licenses (such as the GNU GPL) that give you the right to receive their source code. The complete source code of these tools is available from their official projects:
 
-*List only what PowerStorm IDE really uses. Delete the lines you do not use.*
+- **Arm GNU Toolchain (GCC, Binutils, GDB, Newlib):** the source packages on https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads
+- **GCC and GNU Binutils (including the AVR toolchain):** https://gcc.gnu.org and https://www.gnu.org/software/binutils/
+- **SDCC:** https://sdcc.sourceforge.net
+- **OpenJDK:** https://github.com/openjdk/jdk
+- **OpenJFX / JavaFX:** https://github.com/openjdk/jfx
+- **LLVM / Clangd:** https://github.com/llvm/llvm-project
 
-- **Font Awesome Free** \[version\]: icons under Creative Commons Attribution 4.0 (CC BY 4.0), fonts under the SIL Open Font License 1.1, code under the MIT License. © Fonticons, Inc. https://fontawesome.com
-- **Material Icons / Material Symbols** (Google): Apache License 2.0. © Google LLC. https://fonts.google.com/icons
-- **\[Font or icon name\]**: \[license\]. © \[copyright holder\]. \[URL\]
+You can also write to **support@powerstormide.com**, naming the tool and the version in your installation folder, and we will send you the source code or a link to it, free of charge. This offer is valid for at least three years from the date you received PowerStorm IDE.
 
-## 5. Source Code of Open-Source Components
-
-Some of the tools above are under licenses (such as the GNU GPL) that give you the right to receive their source code. For every such tool shipped with PowerStorm IDE, you can get the complete corresponding source code for the exact version we ship:
-
-- **Online:** \[exact download URL(s) of the source for each version you ship, one per tool\]
-- **By email:** write to **\[your real email\]** and we will send you the source code, or a link to it, free of charge. This offer is valid for at least three years from the date you received PowerStorm IDE.
-
-## 6. Full License Texts
+## 5. Full License Texts
 
 The complete text of each license is in the **LICENSES** folder in the installation folder:
 
@@ -98,27 +77,12 @@ The complete text of each license is in the **LICENSES** folder in the installat
 - GCC Runtime Library Exception, version 3.1
 - Apache License, version 2.0, with LLVM Exceptions
 - BSD, MIT, zlib, and Boost licenses of the tools listed above
-- SIL Open Font License 1.1 and Creative Commons Attribution 4.0 (if used)
+- SIL Open Font License 1.1 and Creative Commons Attribution 4.0, where used
 
-## 7. Firmware You Build
+## 6. Firmware You Build
 
 The programs and firmware you create with PowerStorm IDE belong to you. They may contain parts of C runtime libraries from the toolchains above (for example Newlib, libgcc, AVR-LibC, or the SDCC libraries). Those libraries have their own licenses, which are permissive or come with a runtime or linking exception. If you distribute your firmware, check the license of the libraries your project links, because some require you to keep a copyright notice.
 
-## 8. Contact
+## 7. Contact
 
-For questions about this file or to report a missing credit, write to **\[your real email\]**.
-
----
-
-## Developer ke liye notes (publish se pehle hata dein)
-
-1. **"risv4" ko maine RISC-V samjha hai.** Agar wo kuch aur hai to Section 1.5 sahi karein.
-2. **"Aur bhi baki tools":** Jo bhi tool aap installer mein dete ho (OpenOCD, make, avrdude, ST-Link/CubeProgrammer, GDB, etc.) unka alag entry Section 1.6 ke template se banayein. Sirf wahi likhein jo sach mein ship karte ho, aur har ek ka exact license uski apni LICENSE/COPYING file se dekhein.
-3. **Brackets bharein:** har tool ka version aur build provider, Java ka build (Temurin, Zulu, etc.), email, aur source ke URLs. Source ka URL us **exact version** ka hona chahiye jo aap ship karte ho. Sirf website ka homepage kaafi nahi hai.
-4. **Section 3 aur 4 aapki build se bharein:** Maven/Gradle ki dependency list se saari Java libraries aur jo icons/fonts sach mein use hue hain.
-5. **LICENSES folder banayein:** Section 6 mein jo texts likhe hain, unki poori files installer mein rakhein. Ye sab usi tool ke zip/package mein pehle se hote hain (COPYING, LICENSE files).
-6. **"Unmodified" confirm karein:** Agar aapne kisi tool mein koi bhi change kiya hai (patch, rebuild, config ke bahar ka kuch), to GPL ke hisaab se wo changed source dena padega, aur upar ka "does not modify" wala hissa badalna padega.
-7. **"Alag program ke taur par chalana" tabhi sach hai** jab IDE un tools ko command-line process ki tarah start kare, unki library apne code mein link na kare. Aapne bataya hai ki aisa hi hai, bas ye hamesha aisa hi rakhein.
-8. **SDCC ke PIC non-free libraries:** Agar aap `--use-non-free` ya PIC support ship karte ho, to unka license alag hai aur GPL se alag treat hota hai. Na ho to Section 1.3 mein "Not included" rakhein.
-9. **Sab licenses version ke hisaab se badal sakte hain.** Jo likha hai wo general hai; apne bundled version ki license file se ek baar match zaroor karein.
-10. Main lawyer nahi hoon, ye legal advice nahi hai.
+For questions about this file or to report a missing credit, write to **support@powerstormide.com**.
