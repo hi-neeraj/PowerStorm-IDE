@@ -17,9 +17,9 @@
 
 ## Overview
 
-PowerStorm IDE is a purpose-built development environment for embedded C/C++ engineers. It removes toolchain configuration overhead and interface clutter, so teams can move from project creation to running firmware with minimal setup.
+PowerStorm IDE is an easy-to-use C/C++ IDE for microcontroller and embedded programming. Whether you are a student writing your first firmware, a hobbyist building a hardware project, or an independent developer working on real products, PowerStorm lets you install, create a project and start coding in minutes, with no complicated setup.
 
-The IDE bundles the required toolchains, provides language-server-powered code intelligence, and uses a declarative build system, supporting more than 12,000 microcontrollers out of the box.
+Everything you need is included: compilers, smart code suggestions, live error checking and a simple build system. PowerStorm supports 12,000+ microcontrollers, including popular families such as 8051, STM32 and AVR, so you can spend your time on your code instead of configuration.
 
 ## Key Features
 
