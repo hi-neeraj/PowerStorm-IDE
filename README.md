@@ -2,7 +2,7 @@
 
 # PowerStorm IDE
 
-**A high-performance, C/C++ IDE for microcontroller and embedded systems development**
+**A high-performance C/C++ IDE for microcontroller and embedded systems development**
 
 [![Status](https://img.shields.io/badge/Status-Beta-orange.svg)](https://powerstormide.com)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg)](https://powerstormide.com)
@@ -83,7 +83,7 @@ PowerStorm IDE runs locally on your machine. The Beta release does not collect p
 
 ## Third-Party Software
 
-PowerStorm IDE bundles open-source components, including Clangd and the Arm GNU, AVR-GCC, SDCC, and RISC-V toolchains. Each is executed as a separate program and remains under its own license. Full attributions and license texts are provided in [`THIRD-PARTY-LICENSES`](THIRD-PARTY-LICENSES).
+PowerStorm IDE bundles open-source components, including Clangd and the Arm GNU, AVR-GCC and SDCC toolchains. Each is executed as a separate program and remains under its own license. Full attributions and license texts are provided in [`THIRD-PARTY-LICENSES`](THIRD-PARTY-LICENSES).
 
 ## License
 
@@ -95,6 +95,6 @@ PowerStorm IDE is proprietary software, governed by the End User License Agreeme
 
 Developed and maintained by **Neeraj Kumar**
 
-Copyright (c) 2026. All rights reserved.
+Copyright (c) Neeraj Kumar 2026. All rights reserved.
 
 </div>
