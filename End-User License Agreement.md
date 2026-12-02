@@ -1,4 +1,4 @@
-# End-User License Agreement (EULA) PowerStorm IDE
+# End-User License Agreement (EULA) : PowerStorm IDE
 
 Version: 1.0.0 (Beta) 
 Effective Date: December 1, 2026 
