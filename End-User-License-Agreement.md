@@ -1,9 +1,9 @@
 # End-User License Agreement (EULA) : PowerStorm IDE
 
-**Version:** 1.0.0 (Beta)  
-**Effective Date:** December 1, 2026  
-**Last Updated:** December 1, 2026  
-**Copyright © 2026 Neeraj Kumar.** All rights reserved.
+- **Version:** 1.0.0 (Beta)
+- **Effective Date:** December 1, 2026
+- **Last Updated:** December 1, 2026
+- **Copyright © 2026 Neeraj Kumar.** All rights reserved.
 
 This End-User License Agreement (“EULA”) is a legal agreement between you (an individual or a single entity) and Neeraj Kumar, an individual developer based in India (“Developer”, “I”, “we”), for the PowerStorm IDE software (“the Software”). By clicking “I Agree”, or by installing or using the Software, you agree to this EULA. If you do not agree, do not install or use the Software.
 
