@@ -95,6 +95,6 @@ PowerStorm IDE is proprietary software, governed by the End User License Agreeme
 
 Developed and maintained by **Neeraj Kumar**
 
-Copyright (c) Neeraj Kumar 2026. All rights reserved.
+Copyright (c) 2026 Neeraj Kumar. All rights reserved.
 
 </div>
