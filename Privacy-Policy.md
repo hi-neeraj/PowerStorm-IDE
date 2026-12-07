@@ -1,8 +1,8 @@
 # Privacy Policy: PowerStorm IDE
 
-Version: 1.0.0 (Beta) 
-Effective Date: December 1, 2026 
-Last Updated: December 1, 2026 
+**Version:** 1.0.0 (Beta)  
+**Effective Date:** December 1, 2026  
+**Last Updated:** December 1, 2026  
 
 # 1. Who We Are
 PowerStorm IDE ("the Software") and its website are developed and operated by Neeraj Kumar, an individual developer based in India ("Developer", "we", "us"). We respect your privacy and have built PowerStorm IDE so that it does not collect your personal data. Your use of the Software is also governed by our Terms and Conditions (EULA).
