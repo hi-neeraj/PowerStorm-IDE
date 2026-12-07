@@ -79,7 +79,7 @@ PowerStorm IDE is currently in **Beta**. Features and behavior may change betwee
 
 ## Privacy
 
-The Beta release does not collect personal data. See the [Privacy Policy](https://powerstormide.com) for details.
+The Beta release does not collect personal data. See the [Privacy Policy]([https://powerstormide.com](https://github.com/hi-neeraj/PowerStorm-IDE/blob/main/Privacy-Policy.md)) for details.
 
 ## Third-Party Software
 
