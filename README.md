@@ -83,7 +83,7 @@ The Beta release does not collect personal data. See the [Privacy Policy](https:
 
 ## Third-Party Software
 
-PowerStorm IDE bundles open-source components, including Clangd and the Arm GNU, AVR-GCC and SDCC toolchains. Each is executed as a separate program and remains under its own license. Full attributions and license texts are provided in [`THIRD-PARTY-LICENSES`](THIRD-PARTY-LICENSES).
+PowerStorm IDE bundles open-source components, including Clangd and the Arm GNU, AVR-GCC and SDCC toolchains. Each is executed as a separate program and remains under its own license. Full attributions and license texts are provided in [`THIRD-PARTY-LICENSES`](Third-Party-Software-Licenses.md).
 
 ## License
 
