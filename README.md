@@ -8,6 +8,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg)](https://powerstormide.com)
 [![License](https://img.shields.io/badge/License-Proprietary-blue.svg)](#license)
 [![MCU Support](https://img.shields.io/badge/MCU%20Support-12%2C000%2B-brightgreen.svg)](#key-features)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/your-username)
 
 [Website](https://powerstormide.com) | [Download](../../releases) | [Report an Issue](../../issues) | [Support](mailto:support@powerstormide.com)
 
@@ -20,6 +21,15 @@
 PowerStorm IDE is an easy-to-use C/C++ IDE for microcontroller and embedded programming. Whether you are a student writing your first firmware, a hobbyist building a hardware project, or an independent developer working on real products, PowerStorm lets you install, create a project and start coding in minutes, with no complicated setup.
 
 Everything you need is included: compilers, smart code suggestions, live error checking and a simple build system. PowerStorm supports 12,000+ microcontrollers, including popular families such as 8051, STM32 and AVR, so you can spend your time on your code instead of configuration.
+
+
+
+<div align="center">
+  <img width="850" alt="PowerStorm IDE Workspace" src="https://github.com/user-attachments/assets/27abcb41-a137-45e3-952a-b68ea6468c93" />
+  <br>
+  <sub><em>PowerStorm IDE workspace
+</em></sub>
+</div>
 
 ## Key Features
 
@@ -84,6 +94,12 @@ The Beta release does not collect personal data. See the [Privacy Policy](https:
 ## Third-Party Software
 
 PowerStorm IDE bundles open-source components, including Clangd and the Arm GNU, AVR-GCC and SDCC toolchains. Each is executed as a separate program and remains under its own license. Full attributions and license texts are provided in [`THIRD-PARTY-LICENSES`](Third-Party-Software-Licenses.md).
+
+## Support Development
+
+PowerStorm IDE is independently built and maintained as a free tool for students, hobbyists, and embedded developers. If it saves you time on your projects, consider supporting its ongoing development:
+
+[![Buy Me a Coffee](https://www.buymeacoffee.com/assets/img/custom_images/yellow_img.png)](https://www.buymeacoffee.com/your-username)
 
 ## License
 
